@@ -79,10 +79,10 @@ th { background:#f1f5f9; }
 <tbody>
 <tr><td>WTI Crude Oil</td><td>2026-12-24</td><td>✅ Real-time</td></tr>
 <tr><td>Brent Crude Oil</td><td>2026-12-24</td><td>✅ Real-time</td></tr>
-<tr><td>Shanghai Crude Oil Futures SC</td><td>2026-12-24</td><td>✅ Real-time</td></tr>
+<tr><td>Shanghai Crude Oil Futures SC</td><td>2026-12-25</td><td>✅ Real-time</td></tr>
 <tr><td>VIX</td><td>2026-12-23</td><td>⚠️ Lag 1 days</td></tr>
 <tr><td>U.S. 10-Year Bond</td><td>2026-12-24</td><td>✅ Real-time</td></tr>
-<tr><td>China 10-Year Bond</td><td>2026-12-24</td><td>✅ Real-time</td></tr>
+<tr><td>China 10-Year Bond</td><td>2026-12-25</td><td>✅ Real-time</td></tr>
 <tr><td>Synthetic Time Spread (TIPS-driven)</td><td>2026-12-22</td><td>⚠️ Lag 2 days</td></tr><tr><td>China-U.S. Yield Spread (CN10Y-US10Y)</td><td>2026-12-24</td><td>✅ Real-time</td></tr><tr><td>OVX (display only)</td><td>2026-12-23</td><td>⚠️ Lag 1 days</td></tr><tr><td>Real Time Spread</td><td>2026-12-21</td><td>⚠️ Lag 3 days</td></tr></tbody>
 </table>
 <p><strong>Regression Equation:</strong> Ln(WTI) = 3.2849 + 0.0022×SC + -0.0069×VIX + 0.6255×Synth_TimeSpread + -5.1941×CN_US_Spread, R²=0.873</p>
@@ -112,7 +112,7 @@ th { background:#f1f5f9; }
 </table>
 
 <p><strong>Residual Percentile:</strong> Current residual -0.0400, in the Undervalued zone.</p>
-<p><strong>Synthetic Time Spread Factor Explanation:</strong>Based on the cost-of-carry model, using the 10-year TIPS real yield (DFII10) to construct the theoretical 3-month forward spread. Current synthetic time spread is -0.57, real time spread is 0.95, the difference reflects a geopolitical risk premium.</p><p><strong>Real Time Spread (Verification):</strong>Actual contract spread is 0.95, at the historical 27.9% percentile, confirming the geopolitical risk premium.</p><p><strong>OVX Crude Oil Volatility (Supplementary):</strong>Current 38.04, at the historical 58.1% percentile.</p><p><strong>China-U.S. Yield Spread (Factor):</strong>Current -0.0350, reflecting the relative monetary policy stance between China and the U.S.</p>
+<p><strong>Synthetic Time Spread Factor Explanation:</strong>Based on the cost-of-carry model, using the 10-year TIPS real yield (DFII10) to construct the theoretical 3-month forward spread. Current synthetic time spread is -0.57, real time spread is 0.95, the difference reflects a geopolitical risk premium.</p><p><strong>Real Time Spread (Verification):</strong>Actual contract spread is 0.95, at the historical 27.9% percentile, confirming the geopolitical risk premium.</p><p><strong>OVX Crude Oil Volatility (Supplementary):</strong>Current 38.04, at the historical 58.1% percentile.</p><p><strong>China-U.S. Yield Spread (Factor):</strong>Current -0.0349, reflecting the relative monetary policy stance between China and the U.S.</p>
 <h4>🔬 Advanced Diagnostics</h4>
 <p>Rolling Window Robustness: 2-Year: 19.5% | 3-Year: 17.5%</p>
 <h4>📊 Multi-Period Comparison</h4>
